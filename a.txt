@@ -1,0 +1,15 @@
+ <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/add-book" element={<AddBook />} />
+        <Route path="/users" element={<UsersPage />} />
+        <Route path="/books" element={<Books/>} />
+      </Routes>
+
+
+      {/* Logout */}
+                    <div className="p-4">
+                        <button className="w-full flex items-center justify-center gap-2 bg-red-500 hover:bg-red-600 px-4 py-3 rounded-lg text-white transition">
+                            <LogOut size={18} />
+                            Logout
+                        </button>
+                    </div>
